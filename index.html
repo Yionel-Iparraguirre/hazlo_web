@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HAZLO Perú | Empleo y talento cerca de ti</title>
+  <meta name="description" content="Explora oportunidades en el Perú, descubre cómo postular desde HAZLO y aprende a encontrar personal para tu negocio.">
+  <meta name="theme-color" content="#074e49">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="HAZLO">
+  <meta property="og:title" content="HAZLO Perú · Tu próximo trabajo está más cerca">
+  <meta property="og:description" content="Oportunidades laborales y talento para empresas en el Perú. Conoce HAZLO.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/marca/icono.png">
+  <link rel="preload" as="image" href="assets/marca/hazlo.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/video/portada.webp">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/vendor/animate.min.css">
+  <link rel="stylesheet" href="styles/base.css?v=peru-continuo">
+  <link rel="stylesheet" href="styles/landing.css?v=peru-continuo">
+  <link rel="stylesheet" href="styles/catalogo.css?v=peru-continuo">
+  <link rel="stylesheet" href="styles/movimiento.css?v=peru-continuo">
+  <script>
+    (() => {
+      const raiz = document.documentElement;
+      const sistema = matchMedia('(prefers-reduced-motion: reduce)');
+      function actualizarMovimiento() {
+        raiz.toggleAttribute('data-animaciones', raiz.hasAttribute('data-vista-previa') || !sistema.matches);
+      }
+      raiz.classList.add('con-apertura');
+      actualizarMovimiento();
+      sistema.addEventListener('change', actualizarMovimiento);
+    })();
+  </script>
+  <script defer src="scripts/apertura.js?v=recorridos"></script>
+  <script defer src="assets/vendor/swiper-bundle.min.js"></script>
+  <script defer src="scripts/enlaces.js"></script>
+  <script defer src="scripts/landing.js?v=peru-continuo"></script>
+  <script defer src="scripts/catalogo.js"></script>
+  <script defer src="scripts/movimiento.js?v=peru-continuo"></script>
+</head>
+<body id="inicio">
+  <div class="intro" aria-hidden="true">
+    <video muted playsinline preload="none" disablepictureinpicture></video>
+    <img class="intro-respaldo" alt="">
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ic-Download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></symbol>
+<symbol id="ic-Menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></symbol>
+<symbol id="ic-X" viewBox="0 0 24 24"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></symbol>
+<symbol id="ic-ArrowDownRight" viewBox="0 0 24 24"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></symbol>
+<symbol id="ic-MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></symbol>
+<symbol id="ic-Utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></symbol>
+<symbol id="ic-ShoppingBag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></symbol>
+<symbol id="ic-HardHat" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"></path><path d="M14 6a6 6 0 0 1 6 6v3"></path><path d="M4 15v-3a6 6 0 0 1 6-6"></path><rect x="2" y="15" width="20" height="4" rx="1"></rect></symbol>
+<symbol id="ic-Factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M17 18h1"></path><path d="M12 18h1"></path><path d="M7 18h1"></path></symbol>
+<symbol id="ic-Truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></symbol>
+<symbol id="ic-Wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></symbol>
+<symbol id="ic-LayoutGrid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></symbol>
+<symbol id="ic-UserRound" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></symbol>
+<symbol id="ic-Store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path><path d="M2 7h20"></path><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"></path></symbol>
+<symbol id="ic-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+<symbol id="ic-FileUser" viewBox="0 0 24 24"><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M15 18a3 3 0 1 0-6 0"></path><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"></path><circle cx="12" cy="13" r="2"></circle></symbol>
+<symbol id="ic-BadgeCheck" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></symbol>
+<symbol id="ic-Plus" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M12 5v14"></path></symbol>
+<symbol id="ic-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></symbol>
+<symbol id="ic-Instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></symbol>
+<symbol id="ic-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></symbol><symbol id="ic-Search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></symbol><symbol id="ic-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="ic-ArrowLeft" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></symbol><symbol id="ic-Up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol><symbol id="ic-Clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol></defs></svg>
+  <a class="skip" href="#principal">Ir al contenido</a>
+  <header class="masthead">
+    <div class="wrap nav-row">
+      <a class="brand" href="#inicio" aria-label="HAZLO, inicio"><img class="wordmark" src="assets/marca/hazlo.webp" width="420" height="82" alt="HAZLO"></a>
+      <nav id="navegacion" class="navigation" aria-label="Principal">
+        <a href="#empleos">Empleos</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#ruta-empresa">Empresas</a>
+        <a href="#guias">Guías</a>
+      </nav>
+      <a class="button primary nav-download" href="#descarga"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Download"></use></svg> Descargar la app</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="navegacion" aria-expanded="false" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Menu"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-X"></use></svg></button>
+    </div>
+  </header>
+  <main id="principal">
+    <section class="portada" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title"><span>Tu próximo trabajo</span> <span>está <em>más cerca.</em></span></h1>
+            <p>Encuentra trabajo cerca de casa o a la próxima persona para tu equipo. HAZLO conecta a postulantes y empresas en todo el Perú.</p>
+            <form id="buscador" class="buscador" role="search" action="#empleos" hidden>
+              <label class="campo-busqueda" for="puesto-buscar">
+                <span>Puesto o palabra clave</span>
+                <span class="campo-control">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Search"></use></svg>
+                  <input id="puesto-buscar" name="puesto" type="search" placeholder="Ej. cocinero, ventas, almacén" maxlength="90" autocomplete="off">
+                </span>
+              </label>
+              <label class="campo-busqueda" for="lugar-buscar">
+                <span>Ubicación</span>
+                <span class="campo-control">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg>
+                  <select id="lugar-buscar" name="lugar">
+                    <option value="">Todo el Perú</option>
+                    <option value="lima">Lima</option>
+                    <option value="arequipa">Arequipa</option>
+                    <option value="trujillo">Trujillo</option>
+                    <option value="callao">Callao</option>
+                    <option value="piura">Piura</option>
+                    <option value="cusco">Cusco</option>
+                    <option value="remoto">Trabajo remoto</option>
+                  </select>
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ChevronDown"></use></svg>
+                </span>
+              </label>
+              <button type="submit" class="button orange">Buscar empleos</button>
+            </form>
+            <noscript><p class="buscador sin-js"><a class="button orange" href="#empleos">Explorar puestos</a></p></noscript>
+            <button type="button" class="repetir-apertura" hidden>Volver a ver la apertura</button>
+            <div class="hero-sectores">
+              <strong>Explora por sector</strong>
+              <a href="#empleos" data-elegir-sector="gastronomia">Gastronomía</a>
+              <a href="#empleos" data-elegir-sector="comercio">Comercio</a>
+              <a href="#empleos" data-elegir-sector="logistica">Logística</a>
+            </div>
+          </div>
+          <figure class="hero-art" data-video="portada">
+            <div class="hero-film">
+              <video id="historia-hazlo" autoplay muted playsinline loop preload="auto" poster="assets/video/portada.webp" width="1280" height="720" aria-label="Dos jóvenes usan HAZLO y muestran la aplicación en su celular.">
+                <source src="assets/video/open_hazlo-web.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="hero-pin" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path fill-rule="evenodd" d="M24 3C14 3 7 10 7 20c0 10 11 20 17 25 6-5 17-15 17-25C41 10 34 3 24 3Zm0 9a8 8 0 1 1 0 16 8 8 0 0 1 0-16Z"/></svg></div>
+            <div class="hero-lugar" aria-hidden="true"><svg class="icon"><use href="#ic-MapPin"></use></svg> Todo el Perú</div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="referentes section-space" id="empresas" aria-labelledby="titulo-empresas">
+      <div class="wrap carrusel" data-carousel="empresas" data-reveal>
+        <div class="section-heading">
+          <div><h2 id="titulo-empresas">Empresas en HAZLO<span>.</span></h2><p>Marcas de ejemplo para esta presentación.</p></div>
+          <div class="carrusel-controles" data-carrusel-controles hidden>
+              <button class="carrusel-anterior" type="button" aria-label="Anterior" aria-controls="empresas-lista"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowLeft"></use></svg></button>
+              <button class="carrusel-siguiente" type="button" aria-label="Siguiente" aria-controls="empresas-lista"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></button>
+            </div>
+        </div>
+        <div class="swiper">
+          <ul id="empresas-lista" class="swiper-wrapper">
+            <li class="swiper-slide"><a href="https://www.walmart.com/" class="referente"><img src="assets/imagenes/empresas/walmart.webp" alt="Walmart" width="180" height="45"></a></li>
+            <li class="swiper-slide"><a href="https://www.hubspot.com/" class="referente"><img src="assets/imagenes/empresas/hubspot.webp" alt="HubSpot" width="141" height="47"></a></li>
+            <li class="swiper-slide"><a href="https://www.google.com/" class="referente"><img src="assets/imagenes/empresas/google.webp" alt="Google" width="127" height="44"></a></li>
+            <li class="swiper-slide"><a href="https://www.airbnb.com/" class="referente"><img src="assets/imagenes/empresas/airbnb.webp" alt="Airbnb" width="142" height="47"></a></li>
+            <li class="swiper-slide"><a href="https://www.dropbox.com/" class="referente"><img src="assets/imagenes/empresas/dropbox.webp" alt="Dropbox" width="171" height="37"></a></li>
+            <li class="swiper-slide"><a href="https://www.fedex.com/" class="referente"><img src="assets/imagenes/empresas/fedex.webp" alt="FedEx" width="114" height="37"></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sectores section-space" id="sectores" aria-labelledby="titulo-sectores">
+      <div class="wrap" data-reveal>
+        <div class="section-heading sector-heading">
+          <h2 id="titulo-sectores">Explora nuestras categorías<span>.</span></h2>
+        </div>
+        <div class="sector-ventana"><div class="sector-pista"><ul class="sector-list">
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="gastronomia">
+              <img src="assets/sectores/gastronomia.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Gastronomía</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="comercio">
+              <img src="assets/sectores/comercio.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Comercio</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="construccion">
+              <img src="assets/sectores/construccion.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Construcción</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="produccion">
+              <img src="assets/sectores/produccion.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Producción</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="logistica">
+              <img src="assets/sectores/logistica.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Logística</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="servicios">
+              <img src="assets/sectores/servicios.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Servicios</span>
+            </a>
+          </li>
+          <li>
+            <a class="sector-card" href="#empleos" data-elegir-sector="otros">
+              <img src="assets/sectores/otros.webp" width="94" height="94" alt="" loading="lazy">
+              <span>Otros</span>
+            </a>
+          </li>
+        </ul></div></div>
+      </div>
+    </section>
+
+    <section class="territorio section-space" id="peru" aria-labelledby="titulo-peru">
+      <div class="wrap territorio-grid">
+        <div data-reveal>
+          <h2 id="titulo-peru">Trabajo en todo el Perú<span>.</span></h2>
+          <p>Desde un restaurante hasta un equipo remoto. HAZLO reúne a quienes buscan trabajo con negocios de distintos sectores y regiones.</p>
+          <p class="nota-mapa">Consulta las ofertas de tu ciudad en la app.</p>
+        </div>
+        <figure class="atlas video-frame">
+          <div class="atlas-film"><video id="mapa-peru" autoplay muted playsinline loop preload="auto" poster="assets/movimiento/open_peru.webp" width="1280" height="720" aria-label="Recorrido ilustrado por la costa, la sierra y la selva del Perú con la app HAZLO.">
+            <source src="assets/movimiento/open_peru-web.mp4" type="video/mp4">
+          </video></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="oportunidades section-space" id="empleos" aria-labelledby="titulo-empleos">
+      <div class="wrap">
+        <div class="section-heading" data-reveal>
+          <div>
+            <h2 id="titulo-empleos" tabindex="-1">Trabajos recientes<span>.</span></h2>
+            <p>Conoce puestos de ejemplo. Las vacantes vigentes se consultan en la app.</p>
+          </div>
+        </div>
+        <div class="filtros" data-filtros hidden>
+          <div class="filtro-grupo">
+            <p class="filtro-label" id="etiqueta-sector">Sector</p>
+            <div class="filtro-lista" role="group" aria-labelledby="etiqueta-sector">
+              <button class="filtro" type="button" data-filtro-sector="" aria-pressed="true">Todas</button>
+              <button class="filtro" type="button" data-filtro-sector="gastronomia" aria-pressed="false">Gastronomía</button>
+              <button class="filtro" type="button" data-filtro-sector="comercio" aria-pressed="false">Comercio</button>
+              <button class="filtro" type="button" data-filtro-sector="construccion" aria-pressed="false">Construcción</button>
+              <button class="filtro" type="button" data-filtro-sector="produccion" aria-pressed="false">Producción</button>
+              <button class="filtro" type="button" data-filtro-sector="logistica" aria-pressed="false">Logística</button>
+              <button class="filtro" type="button" data-filtro-sector="servicios" aria-pressed="false">Servicios</button>
+              <button class="filtro" type="button" data-filtro-sector="otros" aria-pressed="false">Otros</button>
+            </div>
+          </div>
+          <div class="filtro-grupo">
+            <p class="filtro-label" id="etiqueta-modalidad">Modalidad</p>
+            <div class="filtro-lista" role="group" aria-labelledby="etiqueta-modalidad">
+              <button class="filtro" type="button" data-filtro-modalidad="" aria-pressed="true">Todas</button>
+              <button class="filtro" type="button" data-filtro-modalidad="presencial" aria-pressed="false">Presencial</button>
+              <button class="filtro" type="button" data-filtro-modalidad="remoto" aria-pressed="false">Remoto</button>
+            </div>
+          </div>
+        </div>
+        <div class="resultados" data-resultados hidden>
+          <p id="estado-resultados" role="status"></p>
+          <button class="text-link limpiar" type="button" data-limpiar hidden>Limpiar filtros</button>
+        </div>
+        <div class="sin-resultados" data-sin-resultados hidden>
+          <h3>Sin coincidencias</h3>
+          <p>Prueba con otro puesto, otra ubicación o una modalidad diferente.</p>
+        </div>
+        <ul class="puestos row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 g-xl-4">
+          <li class="col" data-puesto data-sector="gastronomia" data-lugar="lima" data-modalidad="presencial" data-busqueda="cocina cocinero restaurante">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/preparacion-cocina.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Gastronomía</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Ayudante de cocina</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Lima</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Por turnos</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Apoya con la preparación de ingredientes, el orden de la estación y la limpieza al cierre de cada turno.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>En una oferta similar, revisa el horario de ingreso, la capacitación y los requisitos de manipulación de alimentos.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="comercio" data-lugar="arequipa" data-modalidad="presencial" data-busqueda="ventas vendedor caja atención al cliente comercio">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/ventas.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Comercio</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Atención en tienda</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Arequipa</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Jornada completa</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Orienta a los clientes, repone productos y organiza el área de ventas en coordinación con el equipo de tienda.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Confirma el turno, si el puesto incluye manejo de caja y la ubicación exacta de la tienda.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="construccion" data-lugar="trujillo" data-modalidad="presencial" data-busqueda="construcción operario obra ayudante">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/obra.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Construcción</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Ayudante de obra</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Trujillo</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Por proyecto</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Apoya en el traslado de insumos y la organización del área de trabajo bajo supervisión del equipo de obra.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Antes de postular, pregunta por el equipo de protección, la jornada y el lugar de la obra.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="logistica" data-lugar="callao" data-modalidad="presencial" data-busqueda="logística almacen inventario despacho carga">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/inventario.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Logística</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Auxiliar de almacén</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Callao</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Jornada completa</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Recibe, clasifica y prepara pedidos. Registra los movimientos de mercadería con el equipo de almacén.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Revisa qué tareas requieren esfuerzo físico y cómo están distribuidos los turnos.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="produccion" data-lugar="piura" data-modalidad="presencial" data-busqueda="producción empaquetado operario fábrica">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/empaque-industrial.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Producción</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Operario de empaque</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Piura</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Por turnos</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Organiza productos, prepara materiales de empaque y verifica que las etiquetas coincidan con la orden de trabajo.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Consulta si la empresa ofrece capacitación y dónde queda el local de producción.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="servicios" data-lugar="remoto" data-modalidad="remoto" data-busqueda="soporte atención al cliente servicios virtual remoto">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/guias/oferta.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Servicios</span><span class="modalidad modalidad--remoto">Remoto</span></div>
+                <h3>Asistente de atención al cliente</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Todo el Perú</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Media jornada</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--remoto">Puesto de ejemplo · Remoto</p>
+                    <h3>Qué harías</h3>
+                    <p>Responde consultas por chat o correo y registra los casos que requieren seguimiento del equipo.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Confirma las horas de conexión, el equipo que necesitas y las herramientas que utilizarás.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="otros" data-lugar="cusco" data-modalidad="presencial" data-busqueda="eventos montaje servicios apoyo">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/habitaciones.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Otros</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Apoyo operativo en eventos</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Cusco</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Temporal</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Organiza el espacio antes del evento, orienta a los asistentes y apoya en el cierre de la actividad.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Confirma la fecha, las tareas y la forma de pago antes de enviar tu candidatura.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+          <li class="col" data-puesto data-sector="gastronomia" data-lugar="arequipa" data-modalidad="presencial" data-busqueda="restaurante mozo gastronomía atención al cliente">
+            <article class="puesto content-card">
+              <div class="puesto-media"><img class="puesto-foto" src="assets/puestos/servicio-salon.webp" width="480" height="270" alt="" loading="lazy"></div>
+              <div class="puesto-cuerpo">
+                <div class="puesto-pretitle"><span>Gastronomía</span><span class="modalidad modalidad--presencial">Presencial</span></div>
+                <h3>Atención en salón</h3>
+                <ul class="puesto-meta"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-MapPin"></use></svg> Arequipa</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Clock"></use></svg> Por turnos</li></ul>
+                <details class="ficha">
+                  <summary>Ver ejemplo <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                  <div class="ficha-contenido">
+                    <p class="modalidad modalidad--presencial">Puesto de ejemplo · Presencial</p>
+                    <h3>Qué harías</h3>
+                    <p>Recibe a los clientes, toma pedidos y coordina el servicio de las mesas con el equipo de cocina.</p>
+                    <h3>Qué conviene revisar</h3>
+                    <p>Consulta los horarios de mayor demanda y cómo se organizan los descansos.</p>
+                    <a class="button primary" href="#descarga" data-cerrar-ficha>Conocer la app</a>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="journey" id="como-funciona" aria-labelledby="journey-title">
+      <div class="wrap journey-inner" data-reveal>
+        <h2 id="journey-title">Una app, dos caminos<span>.</span></h2>
+        <p class="section-lead">¿Buscas tu siguiente puesto o a alguien para tu equipo? Elige tu recorrido.</p>
+        <div class="role-tabs" aria-label="Elige tu recorrido"><button type="button" id="tab-postulante" data-role="postulante" aria-controls="ruta-postulante"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-UserRound"></use></svg>Busco trabajo</button>
+<button type="button" id="tab-empresa" data-role="empresa" aria-controls="ruta-empresa"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Store"></use></svg>Busco personal</button></div>
+        <div class="journey-paneles">
+        <div id="ruta-postulante" class="journey-panel" aria-labelledby="tab-postulante">
+        <div class="steps"><h3 class="static-title">Busco trabajo</h3><ol><li><h4>Arma tu perfil.</h4><p>Cuenta qué sabes hacer, agrega tu experiencia y elige qué documentos compartir.</p></li>
+<li><h4>Explora oportunidades.</h4><p>Compara el pago, el horario y la modalidad. Revisa cómo llegar si es presencial o qué necesitas para trabajar en remoto.</p></li>
+<li><h4>Sigue tu postulación.</h4><p>Consulta en la app en qué estado está cada candidatura.</p></li></ol><a class="button primary paso-cta" href="#descarga">Conocer la app</a></div>
+        <figure class="preview preview--postulante" aria-label="Vista de ejemplo para postulantes">
+          <figcaption class="preview-caption">Vista de ejemplo</figcaption>
+          <div class="preview-sheet">
+            <div class="sheet-heading"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-UserRound"></use></svg> Mi postulación</span><span class="sheet-dot" aria-hidden="true"></span></div>
+            <div class="sheet-profile"><img src="assets/ilustraciones/postulante.webp" loading="lazy" alt="" width="64" height="64"><div><small>Postulante</small><strong>Auxiliar de cocina</strong><span>Gastronomía · Presencial</span></div></div>
+            <div class="sheet-progress"><span class=""><i><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Check"></use></svg></i>Enviada</span><span class="current"><i></i>En revisión</span><span class=""><i></i>Aceptada</span></div>
+          </div>
+          <div class="sheet-note"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-FileUser"></use></svg></span><div><strong>Perfil compartido</strong><small>Habilidades y experiencia</small></div></div>
+        </figure>
+      </div>
+<div id="ruta-empresa" class="journey-panel" aria-labelledby="tab-empresa">
+        <div class="steps"><h3 class="static-title">Busco personal</h3><ol><li><h4>Presenta tu negocio.</h4><p>Completa tu perfil de empresa y envía los documentos para la verificación.</p></li>
+<li><h4>Publica una vacante.</h4><p>Detalla el pago, los cupos y si el trabajo es presencial o remoto. Así cada persona puede decidir si el puesto encaja con su día a día.</p></li>
+<li><h4>Revisa a quienes postulan.</h4><p>Abre cada candidatura y consulta el perfil y los documentos que la persona compartió.</p></li></ol><a class="button primary paso-cta" href="#descarga">Publicar desde la app</a></div>
+        <figure class="preview preview--empresa" aria-label="Vista de ejemplo para empresas">
+          <figcaption class="preview-caption">Vista de ejemplo</figcaption>
+          <div class="preview-sheet">
+            <div class="sheet-heading"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Store"></use></svg> Mi negocio</span><span class="sheet-dot" aria-hidden="true"></span></div>
+            <div class="sheet-profile"><img src="assets/ilustraciones/empresa.webp" loading="lazy" alt="" width="64" height="64"><div><small>Empresa</small><strong>Candidaturas recibidas</strong><span>Auxiliar de cocina · Gastronomía</span></div></div>
+            <div class="sheet-progress"><span class=""><i><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Check"></use></svg></i>Recibida</span><span class="current"><i></i>En revisión</span><span class=""><i></i>Aceptada</span></div>
+          </div>
+          <div class="sheet-note"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-BadgeCheck"></use></svg></span><div><strong>Expediente del negocio</strong><small>Verificación aprobada</small></div></div>
+        </figure>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="guias section-space" id="guias" aria-labelledby="titulo-guias">
+      <div class="wrap carrusel" data-carousel="guias" data-reveal>
+        <div class="section-heading">
+          <h2 id="titulo-guias">Guías para tu próximo paso<span>.</span></h2>
+          <div class="carrusel-controles" data-carrusel-controles hidden>
+              <button class="carrusel-anterior" type="button" aria-label="Anterior" aria-controls="guias-lista"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowLeft"></use></svg></button>
+              <button class="carrusel-siguiente" type="button" aria-label="Siguiente" aria-controls="guias-lista"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></button>
+            </div>
+        </div>
+        <div class="swiper">
+          <ul id="guias-lista" class="swiper-wrapper">
+              <li class="swiper-slide">
+                <article class="guia content-card">
+                  <img src="assets/guias/perfil.webp" width="580" height="580" alt="" loading="lazy">
+                  <div class="guia-cuerpo">
+                    <p class="guia-publico">Postulantes</p>
+                    <h3>Cómo preparar tu perfil laboral</h3>
+                    <p>Pon en palabras qué sabes hacer y qué tipo de trabajo buscas.</p>
+                    <details class="ficha">
+                      <summary>Leer guía <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                      <div class="ficha-contenido">
+                        <p>Pon en palabras qué sabes hacer y qué tipo de trabajo buscas.</p>
+                        <ol><li>Elige un puesto objetivo y escribe dos o tres habilidades que puedas explicar con un ejemplo.</li><li>Ordena tus experiencias desde la más reciente. Incluye en qué tareas participaste.</li><li>Revisa que tu disponibilidad y los medios de contacto estén actualizados.</li></ol>
+                      </div>
+                    </details>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="guia content-card">
+                  <img src="assets/guias/oferta.webp" width="580" height="580" alt="" loading="lazy">
+                  <div class="guia-cuerpo">
+                    <p class="guia-publico">Postulantes</p>
+                    <h3>Qué revisar antes de postular</h3>
+                    <p>Lee las condiciones y reconoce si un puesto encaja contigo.</p>
+                    <details class="ficha">
+                      <summary>Leer guía <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                      <div class="ficha-contenido">
+                        <p>Lee las condiciones y reconoce si un puesto encaja contigo.</p>
+                        <ol><li>Compara funciones, horario, modalidad y pago antes de enviar tus datos.</li><li>Calcula el tiempo de traslado si el puesto es presencial. Si es remoto, pregunta por los equipos y el horario.</li><li>Comparte solo los documentos necesarios para la convocatoria.</li></ol>
+                      </div>
+                    </details>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="guia content-card">
+                  <img src="assets/guias/contratar.webp" width="580" height="580" alt="" loading="lazy">
+                  <div class="guia-cuerpo">
+                    <p class="guia-publico">Empresas</p>
+                    <h3>Cómo publicar una oferta clara</h3>
+                    <p>Describe el puesto con los datos que tu próximo integrante necesita.</p>
+                    <details class="ficha">
+                      <summary>Leer guía <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-ArrowRight"></use></svg></summary>
+                      <div class="ficha-contenido">
+                        <p>Describe el puesto con los datos que tu próximo integrante necesita.</p>
+                        <ol><li>Usa un título específico como «Auxiliar de almacén» e indica las tareas habituales.</li><li>Detalla la modalidad, el horario, el pago y la ubicación si el trabajo es presencial.</li><li>Define requisitos relacionados con el puesto y revisa el texto antes de enviarlo.</li></ol>
+                      </div>
+                    </details>
+                  </div>
+                </article>
+              </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-space" id="preguntas" aria-labelledby="faq-title"><div class="wrap faq-grid" data-reveal>
+      <div><h2 id="faq-title">Preguntas frecuentes<span>.</span></h2></div><div class="answers"><details name="faq"><summary>¿Cómo empiezo a buscar trabajo?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>Elige el perfil de postulante en la app, completa tus datos y selecciona tu zona. Puedes filtrar por ubicación y modalidad. En cada oferta revisa los requisitos antes de enviar tu postulación.</p></details>
+<details name="faq"><summary>¿Qué significa que un negocio esté verificado?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>El equipo de HAZLO revisó el expediente y las evidencias que presentó la empresa. Antes de postular, consulta también las condiciones de la oferta que te interesa.</p></details>
+<details name="faq"><summary>¿Qué puedo ver antes de postular?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>El detalle de la oferta reúne las tareas, los requisitos, el pago, la jornada, la ubicación, los cupos y el cierre de postulaciones.</p></details>
+<details name="faq"><summary>¿Cómo puedo publicar mi primera oferta?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>Crea tu perfil de empresa, completa la verificación de tu negocio y prepara tu oferta. Una vez aprobada la verificación, puedes enviarla a moderación.</p></details>
+<details name="faq"><summary>¿Dónde consulto el acceso para Android?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>En la sección de descarga encontrarás el canal de acceso disponible. También puedes escribir al Instagram oficial de HAZLO.</p></details>
+        <details name="faq"><summary>¿Puedo encontrar ofertas en mi ciudad?<svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Plus"></use></svg></summary><p>HAZLO está pensado para todo el Perú. Consulta en la app los puestos publicados en tu zona y las oportunidades remotas.</p></details></div>
+    </div></section>
+
+    <section class="download" id="descarga" aria-labelledby="descarga-title">
+      <div class="wrap download-grid" data-reveal>
+        <img class="app-icon" src="assets/marca/app.webp" width="110" height="110" alt="" loading="lazy">
+        <div>
+          <h2 id="descarga-title">Lleva HAZLO en tu celular.</h2>
+          <p id="store-note">Consulta en el Instagram oficial el acceso a la app para Android.</p>
+        </div>
+        <a id="store-action" class="button primary" href="https://www.instagram.com/hazlo.ch/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Download"></use></svg> <span>Consultar descarga</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="pie" id="nosotros">
+    <div class="wrap">
+      <div class="pie-grid">
+        <div class="pie-marca">
+          <a href="#inicio" aria-label="HAZLO, inicio"><img src="assets/marca/hazlo.webp" width="420" height="82" alt="HAZLO" loading="lazy"></a>
+          <p>Conectamos a personas y empresas para que encuentren trabajo y talento en el Perú.</p>
+        </div>
+        <nav aria-label="Explorar HAZLO">
+          <h2>Explorar</h2>
+          <a href="#empleos">Empleos</a><a href="#sectores">Sectores</a><a href="#peru">Mapa del Perú</a>
+        </nav>
+        <nav aria-label="Empezar con HAZLO">
+          <h2>Empezar</h2>
+          <a href="#ruta-postulante">Busco trabajo</a><a href="#ruta-empresa">Busco personal</a><a href="#descarga">Descarga para Android</a>
+        </nav>
+        <nav aria-label="Ayuda y comunidad">
+          <h2>Ayuda y comunidad</h2>
+          <a href="#guias">Guías</a><a href="#preguntas">Preguntas frecuentes</a>
+          <a data-instagram href="https://www.instagram.com/hazlo.ch/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Instagram"></use></svg> <strong>@hazlo.ch</strong></a>
+        </nav>
+      </div>
+      <div class="pie-base"><span>HAZLO · Perú</span><a href="#inicio">Volver al inicio <svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Up"></use></svg></a></div>
+    </div>
+  </footer>
+  <dialog class="lectura" id="dialogo-ficha" aria-labelledby="dialogo-titulo">
+    <div class="lectura-cuerpo">
+      <form method="dialog"><button class="carrusel-anterior" type="submit" aria-label="Cerrar" autofocus><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-X"></use></svg></button></form>
+      <h2 id="dialogo-titulo"></h2>
+      <div id="dialogo-texto"></div>
+    </div>
+  </dialog>
+</body>
+</html>

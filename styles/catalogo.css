@@ -1,0 +1,130 @@
+/* Sectores y resultados */
+.sectores, .referentes, .oportunidades { background: #fff; }
+.sectores { padding-block: clamp(52px, 6vw, 96px); }
+.sector-ventana {
+  --ancho-sector: clamp(150px, 20vw, 280px);
+  --espacio-sector: clamp(12px, 1.3vw, 22px);
+  overflow-x: auto;
+}
+.sector-pista { display: flex; width: max-content; padding-block: 5px; }
+.sector-list {
+  display: flex; flex: none; align-items: stretch; gap: var(--espacio-sector);
+  margin: 0; padding: 0 var(--espacio-sector) 0 0; list-style: none;
+}
+.sector-list > li { width: var(--ancho-sector); }
+.sector-list :focus-visible { outline-offset: -4px; }
+.sector-list[aria-hidden] { display: none; }
+@keyframes avanzar-sectores { to { transform: translateX(-50%); } }
+:where(html[data-animaciones]) .sector-ventana.en-bucle { overflow-x: clip; }
+:where(html[data-animaciones]) .en-bucle .sector-list[aria-hidden] { display: flex; }
+:where(html[data-animaciones]) .en-bucle .sector-pista { animation: avanzar-sectores 38s linear infinite; }
+:where(html[data-animaciones]) .sector-ventana.en-bucle:has(:focus-visible) { overflow-x: auto; }
+:where(html[data-animaciones]) .en-bucle:has(:focus-visible) .sector-pista { animation: none; }
+:where(html[data-animaciones]) .en-bucle:has(:focus-visible) .sector-list[aria-hidden] { display: none; }
+.sector-card {
+  display: grid; justify-items: center; align-content: center; gap: 14px; height: 100%; min-height: clamp(150px, 16vw, 222px);
+  min-width: 0; padding: 12px 7px 16px; border: 1px solid #dce6df; border-radius: 17px;
+  background: #fff; color: var(--deep); font-size: clamp(.95rem, 1.3vw, 1.25rem); font-weight: 800; text-align: center;
+}
+.sector-card img { width: clamp(61px, 7.4vw, 96px); height: clamp(61px, 7.4vw, 96px); object-fit: contain; }
+.sector-card:hover, .sector-card:focus-visible { background: var(--mint); border-color: #9ac9b5; color: var(--deep); }
+.oportunidades { border-block: 1px solid #e8e8df; }
+.filtros { display: flex; flex-wrap: wrap; gap: 15px 28px; }
+.filtro-label { margin-bottom: 7px; font-size: .85rem; font-weight: 800; }
+.filtro-lista { display: flex; flex-wrap: wrap; gap: 7px; }
+.filtro {
+  min-height: 42px; padding: 7px 15px; border: 1px solid #bcd4c2; border-radius: 999px;
+  background: #f6faf5; color: var(--deep); font-size: .84rem; font-weight: 800;
+}
+.filtro:hover { background: var(--mint); }
+.filtro[aria-pressed="true"] { background: var(--orange); border-color: var(--orange); color: var(--deep); }
+.resultados { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 15px; margin-block: 13px 12px; }
+.resultados p { color: var(--muted); font-size: .88rem; line-height: 1.55; }
+.limpiar { border: 0; background: transparent; padding: 0; min-height: 36px; font-size: .88rem; }
+.sin-resultados { margin-block: 15px; padding: 22px 25px; border-radius: 16px; background: var(--mint); }
+.sin-resultados p { margin-top: 8px; color: var(--muted); line-height: 1.55; }
+.puestos { padding: 0; list-style: none; }
+.puesto {
+  display: flex; flex-direction: column; height: 100%; overflow: hidden;
+  border: 1px solid var(--line); border-radius: 18px; background: var(--white);
+}
+.puesto:hover { border-color: #9cbaab; }
+.puesto-media { aspect-ratio: 16 / 9; overflow: hidden; background: var(--mint); }
+.puesto-foto { width: 100%; height: 100%; object-position: center 39%; object-fit: cover; background: var(--mint); }
+@media (hover: hover) {
+  :where(html[data-animaciones]) .puesto-foto { transform: scale(1.08); transition: transform .75s cubic-bezier(.22,.61,.36,1); }
+  :where(html[data-animaciones]) .puesto:is(:hover, :focus-within) .puesto-foto { transform: scale(1); }
+}
+.puesto-cuerpo { display: flex; flex: 1; flex-direction: column; padding: 16px 17px 11px; }
+.puesto-pretitle { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 7px; }
+.puesto-pretitle > span:first-child { color: var(--muted); font-size: .78rem; font-weight: 800; }
+.modalidad { width: fit-content; padding: 4px 9px; border-radius: 999px; font-size: .75rem; font-weight: 800; color: #185243; background: #e3f2e9; }
+.modalidad--remoto { color: #813708; background: #ffebdc; }
+.puesto h3 { margin-block: 10px 8px; font-size: clamp(1.08rem, 1.55vw, 1.34rem); line-height: 1.27; }
+.puesto-meta { display: flex; flex-wrap: wrap; gap: 5px 13px; padding: 0 0 15px; margin: 0; list-style: none; color: var(--muted); font-size: .83rem; }
+.puesto-meta li { display: flex; align-items: center; gap: 5px; }
+.puesto-meta .icon { color: var(--green); }
+.ficha { margin-top: auto; border-top: 1px solid var(--line); }
+.ficha summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-block: 11px;
+  color: var(--accent); list-style: none; font-size: .91rem; font-weight: 800;
+}
+.ficha summary::-webkit-details-marker { display: none; }
+.ficha summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ficha-contenido { color: var(--muted); font-size: .99rem; line-height: 1.65; }
+.ficha-contenido p + h3, .ficha-contenido p + ol { margin-top: 13px; }
+.ficha-contenido h3 { color: var(--ink); font-size: 1.13rem; margin: 0 0 5px; }
+.ficha-contenido ol { padding-left: 22px; }
+.ficha-contenido li + li { margin-top: 10px; }
+.ficha-contenido .button { margin-top: 18px; }
+
+.lectura {
+  width: min(540px, calc(100% - 28px)); max-height: calc(100dvh - 28px); padding: 0;
+  border: 1px solid var(--line); border-radius: 21px; background: var(--white); color: var(--ink);
+  box-shadow: 0 24px 64px #103c3940;
+}
+.lectura::backdrop { background: #062e29bb; }
+.lectura-cuerpo { position: relative; padding: 31px clamp(19px, 5vw, 38px); }
+.lectura-cuerpo form { position: absolute; top: 12px; right: 12px; }
+.lectura-cuerpo h2 { margin: 0 42px 14px 0; font-size: clamp(1.6rem, 4.5vw, 2.5rem); }
+
+/* Carruseles de empresas y guías */
+
+.referentes .section-space { padding-bottom: 42px; }
+.carrusel-controles { display: flex; align-items: center; gap: 8px; flex: none; }
+.carrusel-controles button:hover:not(:disabled) { background: var(--mint); border-color: #b0cdbb; }
+.carrusel-controles button:disabled, .carrusel-controles .swiper-button-disabled {
+  opacity: .56; cursor: default; background: var(--white);
+}
+.carrusel .swiper { margin-inline: -4px; padding: 4px; }
+.carrusel .swiper-wrapper { padding: 0; list-style: none; }
+.carrusel .swiper-slide { height: auto; }
+.carrusel .swiper:not(.swiper-initialized) { overflow: visible; }
+.carrusel .swiper:not(.swiper-initialized) .swiper-wrapper {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px;
+}
+.carrusel .swiper:not(.swiper-initialized) .swiper-slide { width: auto; }
+.carrusel .swiper-slide :focus-visible { outline-offset: -4px; }
+.referente {
+  display: grid; place-items: center; height: 100%; min-height: clamp(95px, 9vw, 142px);
+  padding: 16px; background: white; border: 1px solid #dee5e1; border-radius: 16px;
+}
+.referente img { max-width: 100%; width: auto; max-height: 48px; object-fit: contain; }
+.referente:hover { border-color: #98bda7; }
+.guia { min-height: 210px; height: 100%; display: grid; grid-template-columns: .78fr 1.22fr; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--white); }
+.guia > img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.guia-cuerpo { display: flex; flex-direction: column; padding: 15px 14px 5px; min-width: 0; }
+.guia-publico { color: var(--green); font-size: .77rem; font-weight: 800; }
+.guia h3 { margin: 6px 0; color: var(--deep); font-size: clamp(1rem, 1.48vw, 1.24rem); line-height: 1.24; }
+.guia h3 + p { margin-bottom: 10px; color: var(--muted); font-size: .9rem; line-height: 1.48; }
+@media (max-width: 975px) {
+  .sector-card { font-size: .88rem; }
+}
+@media (max-width: 710px) {
+  .sector-heading { align-items: start; flex-direction: column; gap: 3px; }
+  .sector-card { font-size: .95rem; padding: 9px 3px 12px; overflow-wrap: anywhere; }
+  .filtro { font-size: .8rem; padding-inline: 12px; }
+  .carrusel .swiper:not(.swiper-initialized) .swiper-wrapper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guias .swiper:not(.swiper-initialized) .swiper-wrapper { grid-template-columns: 1fr; }
+}
+

@@ -1,0 +1,47 @@
+/* La película contiene las dos olas y el dibujo progresivo del logo. */
+.intro { display: none; }
+.con-apertura .intro:not([hidden]) {
+  position: fixed; inset: 0; z-index: 90; display: grid; place-items: center;
+  overflow: hidden; isolation: isolate; background: #fff4e6;
+}
+/* Si el script no llega, el contenido vuelve a quedar accesible. */
+.con-apertura .intro:not([data-fase]):not([hidden]) { animation: liberar-pagina 0s 5s forwards; }
+@keyframes liberar-pagina { to { visibility: hidden; } }
+.intro video, .intro-respaldo {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.intro-respaldo { display: none; }
+.intro[data-fase="respaldo"] .intro-respaldo,
+.intro[data-fase="salida"] .intro-respaldo[src] { display: block; background: var(--green); object-fit: contain; }
+.intro[data-fase="pelicula"] .intro-respaldo { display: none; }
+.intro[data-fase="salida"] { animation: bajar-cortina 950ms cubic-bezier(.65,0,.22,1) both; animation-duration: 950ms !important; }
+@keyframes bajar-cortina {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+@keyframes entrar-titular {
+  from { opacity: 0; transform: translateX(-.55em); }
+  to { opacity: 1; transform: none; }
+}
+.portada-entrando .hero h1 > span, .portada-entrando .hero-copy > p {
+  animation: entrar-titular .62s cubic-bezier(.16,.76,.22,1) both;
+  animation-duration: .62s !important;
+}
+.portada-entrando .hero h1 > span:first-child { animation-delay: .38s; }
+.portada-entrando .hero h1 > span + span { animation-delay: .94s; }
+.portada-entrando .hero-copy > p { animation-delay: 1.5s; }
+@keyframes flotar { from { translate: 0 0; } to { translate: 0 -6px; } }
+@keyframes aparecer-seccion { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+html[data-animaciones] { scroll-behavior: smooth; }
+:where(html[data-animaciones]) :is(.hero-pin, .hero-lugar) { animation: flotar 3.6s ease-in-out infinite alternate; }
+:where(html[data-animaciones]) .hero-lugar { animation-delay: -1s; }
+:where(html[data-animaciones]) .seccion-observada:not(.seccion-visible):not(:focus-within) { opacity: 0; }
+:where(html[data-animaciones]) .seccion-visible { animation: aparecer-seccion .75s ease-out both; }
+:where(html[data-animaciones]) .puesto-aparece { animation: fadeInUp .32s ease-out both; }
+:where(html[data-animaciones]) :is(.button, .sector-card, .puesto, .filtro) { transition: background .18s, border-color .18s, box-shadow .18s, transform .18s; }
+:where(html[data-animaciones]) .button:hover { transform: translateY(-2px); }
+:where(html[data-animaciones]) .sector-card:hover { transform: translateY(-3px); }
+.repetir-apertura { border: 0; background: transparent; color: var(--green); font: inherit; font-size: .88rem; text-decoration: underline; text-underline-offset: .24em; padding: 10px 0; margin-top: 12px; justify-self: start; }
+
+/* En una entrada por ancla, el fundido espera a que se retire la apertura. */
+html:has(.intro:not([hidden])) :is(.seccion-visible, .pasos-visibles .steps li) { animation-play-state: paused; }
