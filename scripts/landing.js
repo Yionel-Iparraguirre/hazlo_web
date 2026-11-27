@@ -111,7 +111,6 @@ function activarCintaSectores() {
 
 function activarCarruseles() {
   if (!window.Swiper) return;
-  const sistema = matchMedia('(prefers-reduced-motion: reduce)');
   const velocidad = () => document.documentElement.hasAttribute('data-animaciones') ? 385 : 0;
   for (const region of document.querySelectorAll('[data-carousel]')) {
     const controles = region.querySelector('[data-carrusel-controles]');
@@ -146,7 +145,7 @@ function activarCarruseles() {
 
     actualizarControles();
     carrusel.on('lock unlock resize', actualizarControles);
-    sistema.addEventListener('change', () => {
+    document.addEventListener('hazlo:movimiento', () => {
       carrusel.params.speed = velocidad();
     });
   }
