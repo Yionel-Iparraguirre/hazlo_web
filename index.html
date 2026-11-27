@@ -26,18 +26,33 @@
     (() => {
       const raiz = document.documentElement;
       const sistema = matchMedia('(prefers-reduced-motion: reduce)');
+      const clave = 'hazlo.seguirMovimientoDelSistema';
+      let seguirSistema = false;
+      try { seguirSistema = localStorage.getItem(clave) === '1'; } catch {}
+
       function actualizarMovimiento() {
-        raiz.toggleAttribute('data-animaciones', raiz.hasAttribute('data-vista-previa') || !sistema.matches);
+        raiz.toggleAttribute('data-animaciones', !seguirSistema || !sistema.matches);
+        document.dispatchEvent(new Event('hazlo:movimiento'));
       }
       raiz.classList.add('con-apertura');
       actualizarMovimiento();
       sistema.addEventListener('change', actualizarMovimiento);
+      document.addEventListener('DOMContentLoaded', () => {
+        const control = document.getElementById('movimiento-del-sistema');
+        control.checked = seguirSistema;
+        control.parentElement.hidden = false;
+        control.addEventListener('change', () => {
+          seguirSistema = control.checked;
+          try { localStorage.setItem(clave, seguirSistema ? '1' : '0'); } catch {}
+          actualizarMovimiento();
+        });
+      });
     })();
   </script>
   <script defer src="scripts/apertura.js?v=recorridos"></script>
   <script defer src="assets/vendor/swiper-bundle.min.js"></script>
   <script defer src="scripts/enlaces.js"></script>
-  <script defer src="scripts/landing.js?v=peru-continuo"></script>
+  <script defer src="scripts/landing.js?v=animaciones-publicas"></script>
   <script defer src="scripts/catalogo.js"></script>
   <script defer src="scripts/movimiento.js?v=peru-continuo"></script>
 </head>
@@ -582,6 +597,7 @@
         <nav aria-label="Ayuda y comunidad">
           <h2>Ayuda y comunidad</h2>
           <a href="#guias">Guías</a><a href="#preguntas">Preguntas frecuentes</a>
+          <label hidden><input type="checkbox" id="movimiento-del-sistema"> Usar los ajustes de movimiento de mi dispositivo</label>
           <a data-instagram href="https://www.instagram.com/hazlo.ch/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ic-Instagram"></use></svg> <strong>@hazlo.ch</strong></a>
         </nav>
       </div>
